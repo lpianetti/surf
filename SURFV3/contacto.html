@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./css/estilosSurfCov3.css">
+
+
+    <!-- fuentes -->
+
+
+    <!-- TITULO -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anta&display=swap" rel="stylesheet">
+
+
+    <!-- fuentes nav y footer -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Inline+Display:wght@100..900&family=Mohave:ital,wght@0,300..700;1,300..700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- fuente main -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kite+One&display=swap" rel="stylesheet">
+
+    <!-- favicon -->
+    <link rel="icon" href="img/logoaceleste.ico">
+
+    <title>Contacto | Surf & Stuff Co.</title>
+
+
+</head>
+
+<body class="contenedorGrid">
+
+    <header>
+
+
+    </header>
+
+
+    <main>
+        <!-- slider principal -->
+        <div class="slideshow-container">
+            <div class="mySlides transicion">
+              <img src="./img/Surfing2.jpg" style="width:100%">
+              <div class="texto">SURF</div>
+            </div>
+            <div class="mySlides transicion">
+              <img src="./img/Surfing4.jpeg" style="width:100%">
+              <div class="texto">IS</div>
+            </div>
+            <div class="mySlides transicion">
+              <img src="./img/surfer-wave.jpeg" style="width:100%">
+              <div class="texto">FREEDOM</div>
+            </div>
+          </div>
+        <br>
+
+
+        <h1>Contactate con nosotros</h1>
+        <h2 class="h2contacto">Enjoy your trip: somos más que una tienda de Surf</h2>
+
+        <div class="contenedorform">
+            <form class="form">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required placeholder="Ingrese su nombre..."><br>
+
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" required placeholder="Ingrese su apellido..."><br>
+
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required placeholder="Ingrese su correo eléctronico..."><br>
+
+                <label for="telefono">Teléfono de Contacto:</label>
+                <input type="tel" id="telefono" name="telefono" required
+                    placeholder="Ingrese su número de teléfono..."><br>
+
+                <label for="comentarios">Comentarios:</label><br>
+                <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea><br>
+
+                <div class="Btn-container">
+                    <button class="enviarbtn" type="submit" onclick="enviarFormulario()">Enviar</button>
+                    <button class="borrarbtn" type="button" onclick="limpiarFormulario()">Borrar</button>
+                </div>
+
+            </form>
+
+        </div>
+
+
+
+
+        <br><br>
+
+
+        <!-- <div class="contenedor-api"> -->
+            <div class="tarjeta-api">
+                <div class="divapi2" id="apiID">
+                    <h1>Dolar API</h1>
+                    <img src="./img/dolar_api.jpg" alt="dolar.api">                  
+                    <div class="apibtn">
+                        <button class="apiboton" type="button" onclick="traerapi()">API FETCH</button>
+                    </div>
+                </div>
+
+            </div>
+
+            
+
+        <!-- </div> -->
+        </div>
+
+
+
+
+
+
+
+    </main>
+
+    <footer>
+
+
+    </footer>
+
+
+    <script src="./js/Scripts.js"></script>
+
+</body>
+
+</html>
